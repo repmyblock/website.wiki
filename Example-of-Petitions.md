@@ -1,12 +1,12 @@
 ### Ohio _(last check 12/10/2021)_
-: https://www.ohiosos.gov/elections/elections-officials/forms-petitions
+https://www.ohiosos.gov/elections/elections-officials/forms-petitions
 
 ### New York _(last check 12/10/2021)_
-: https://www.elections.ny.gov/RunningOffice.html
+https://www.elections.ny.gov/RunningOffice.html
 
 ### Illinois _(last check 12/10/2021)_
-: https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/
+https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/
 
 ### Washington State
-: https://www.wa-democrats.org/about/documents
-: https://FileForPCO.com (Private group.)
+https://www.wa-democrats.org/about/documents<BR>
+https://FileForPCO.com (Private group.)
