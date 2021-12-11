@@ -6,3 +6,6 @@ https://www.elections.ny.gov/RunningOffice.html
 
 ### Illinois _(last check 12/10/2021)_
 https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/
+
+### Washington State
+https://www.wa-democrats.org/about/documents
