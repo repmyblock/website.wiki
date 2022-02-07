@@ -4,6 +4,9 @@ https://www.ohiosos.gov/elections/elections-officials/forms-petitions
 ### New York _(last check 12/10/2021)_
 https://www.elections.ny.gov/RunningOffice.html
 
+### Florida _(last check 2/7/2021)_
+Lee County: https://www.lee.vote/Committees-and-Parties/Precinct-Committeemen-and-Committeewomen (Ask Tyler)
+
 ### Illinois _(last check 12/10/2021)_
 https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/
 
