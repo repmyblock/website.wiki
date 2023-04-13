@@ -20,7 +20,8 @@ https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/
 
 ### Washington State
 https://www.wa-democrats.org/about/documents<BR>
-https://FileForPCO.com (Private group.)
+https://FileForPCO.com (Private group.)<BR>
+https://www.sos.wa.gov/elections/vrdb/extract-requests.aspx
 
 ### [U.S. DEPARTMENT OF AGRICULTURE](http://www.usda.gov/)
 https://www.fsa.usda.gov/news-room/county-committee-elections/index
