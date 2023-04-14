@@ -4,7 +4,7 @@ https://www.ohiosos.gov/elections/elections-officials/forms-petitions<BR>
 ### New York _(last check 12/10/2021)_
 https://www.elections.ny.gov/RunningOffice.html<BR>
 
-### New Jersey
+### New Jersey _(last check 04/12/2023)_
 https://www.co.somerset.nj.us/government/elected-officials/county-clerk/election-division/county-committee<BR>
 https://www.co.somerset.nj.us/home/showpublisheddocument/42293/637613409610570000<BR>
 https://www.co.somerset.nj.us/home/showpublisheddocument/44123/637843289369370000<BR>
@@ -18,7 +18,7 @@ Lee County: https://www.lee.vote/Committees-and-Parties/Precinct-Committeemen-an
 ### Illinois _(last check 12/10/2021)_
 https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/<BR>
 
-### Washington State
+### Washington State _(last check 04/13/2023)_
 https://www.wa-democrats.org/about/documents<BR>
 https://FileForPCO.com (Private group.)<BR>
 https://www.sos.wa.gov/elections/vrdb/extract-requests.aspx
