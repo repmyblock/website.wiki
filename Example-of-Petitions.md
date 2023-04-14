@@ -14,6 +14,7 @@ https://law.justia.com/codes/new-jersey/2013/title-19/section-19-23-7<BR>
 
 ### Florida _(last check 2/7/2021)_
 Lee County: https://www.lee.vote/Committees-and-Parties/Precinct-Committeemen-and-Committeewomen (Ask Tyler)<BR>
+Broward County: https://www.browardvotes.gov
 
 ### Illinois _(last check 12/10/2021)_
 https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/<BR>
