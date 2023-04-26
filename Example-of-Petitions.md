@@ -12,6 +12,9 @@ https://www.co.somerset.nj.us/home/showpublisheddocument/33524/63692989806827000
 https://sussexcountyclerk.org/forms/PRIMARY-PETITION-FOR-MEMBER-OF-COUNTY-COMMITTEE.pdf<BR>
 https://law.justia.com/codes/new-jersey/2013/title-19/section-19-23-7<BR>
 
+Union County: https://ucnj.org/boe/county-party-bylaws/<BR>
+
+
 ### Florida _(last check 2/7/2021)_
 Lee County: https://www.lee.vote/Committees-and-Parties/Precinct-Committeemen-and-Committeewomen (Ask Tyler)<BR>
 Broward County: https://www.browardvotes.gov
