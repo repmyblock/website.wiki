@@ -13,6 +13,7 @@ https://sussexcountyclerk.org/forms/PRIMARY-PETITION-FOR-MEMBER-OF-COUNTY-COMMIT
 https://law.justia.com/codes/new-jersey/2013/title-19/section-19-23-7<BR>
 
 Union County: https://ucnj.org/boe/county-party-bylaws/<BR>
+https://unioncountyvotes.com/candidate-petitions/<BR>
 
 
 ### Florida _(last check 2/7/2021)_
