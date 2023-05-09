@@ -7,6 +7,10 @@ DE:<BR>
 DE D: https://www.deldems.org/DNC2024<BR>
 DE R: <BR>
 
+NY:<BR>
+NY D: https://www.nydems.org/delegates<BR>
+NY R:<BR>
+
 TN: https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates<BR>
 TN D: https://www.tndp.org/delegateselection<BR>
 TN R:<BR>
