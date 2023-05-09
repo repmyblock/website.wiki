@@ -6,6 +6,10 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 National D: <BR>
 National R: <BR>
 
+CA:<BR>
+CA D: https://cadem.org/democratic-national-convention<BR>
+CA R:<BR>
+
 DE:<BR> 
 DE D: https://www.deldems.org/DNC2024<BR>
 DE R: <BR>
