@@ -3,6 +3,10 @@ Dropbox with Rules: https://www.dropbox.com/sh/4nsw4szj16m9761/AACMNq4a6v5SCm01o
 National D: <BR>
 National R: <BR>
 
+DE:<BR> 
+DE D: https://www.deldems.org/DNC2024<BR>
+DE R: <BR>
+
 TN: https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates<BR>
 TN D: https://www.tndp.org/delegateselection<BR>
 TN R:<BR>
