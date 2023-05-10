@@ -32,45 +32,52 @@ AK R: Green Paper: https://www.thegreenpapers.com/P24/AK-R<BR>
 
 **AZ - Arizona**<BR> 
 AZ Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 AZ D: https://azdem.org/dnc-delegate-selection<BR>
+AZ D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 AZ R:<BR>
+AZ R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **AR - Arkansas**<BR> 
 AR Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 AR D: https://www.arkdems.org<BR>
+AR D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 AR R:<BR>
+AR R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **CA - California**<BR>
 CA Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 CA D: https://cadem.org/democratic-national-convention<BR>
+CA D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 CA R:<BR>
+CA R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **CO - Colorado**<BR>
 CO Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 CO D: https://www.coloradodems.org/dsp<BR>
+CO D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 CO R:<BR>
+CO R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **CT - Connecticut**<BR>
 CT Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 CT D: https://ctdems.org/your-party/committee-information<BR>
+CT D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 CT R:<BR>
+CT R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **DE - Delaware**<BR> 
 DE Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 DE D: https://www.deldems.org/DNC2024<BR>
+DE D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 DE R: <BR>
+DE R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **DC - District of Columbia**<BR>
 DC Law:<BR>
-AL Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 DC D: https://www.dcdemocraticparty.org/run-for-delegate<BR>
+DC D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 DC R:<BR>
+DC R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 
 **FL - Florida**<BR>
 FL Law:<BR>
