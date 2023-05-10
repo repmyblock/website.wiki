@@ -30,52 +30,38 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |IA - Iowa|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](https://iowademocrats.org/delegate-selection-plan-23)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
 |KS - Kansas|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](https://kansasdems.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
 |KY - Kentucky|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](https://kydemocrats.org/about/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|LA - Louisiana|[Law](https://www.sos.la.gov/ElectionsAndVoting/PublishedDocuments/ElectionsCalendar2024.pdf)|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](https://louisianademocrats.org/delegate)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|ME - Maine|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|MD - Maryland|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|MA - Massachusetts|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|MI - Michigan|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|MN - Minnesota|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|MS - Mississippi|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|MO - Missouri|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NE - Nebraska|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NV - Nevada|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NH - New Hampshire|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NJ - New Jersey|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NM - New Mexico|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NC - North Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|ND - North Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|NY - New York|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|OH - Ohio|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|OK - Oklahoma|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|OR - Oregon|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|PA - Pennsylvania|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|RI - Rhode Island|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|SC - South Carolina|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|SD - South Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|TN - Tennessee|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|UT - Utah|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|VT - Vermont|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|VA - Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|WA - Washington|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|WV - West Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|WI - Wisconsin|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|WY - Wyoming|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|PR - Puerto Rico|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|GU - Guam|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|AS - American Samoa|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
 
-
-| 
-KY D: <BR>
-| LA - Louisiana
-LA Law: https://www.sos.la.gov/ElectionsAndVoting/PublishedDocuments/ElectionsCalendar2024.pdf<BR>
-LA D: https://louisianademocrats.org/delegate <I>(2020)</I><BR>
-| ME - Maine|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)
-| MD - Maryland|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)
-| MA - Massachusetts|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-| MI - Michigan
-| MN - Minnesota
-| MS - Mississippi
-| MO - Missouri
-| MT - Montana
-| NE - Nebraska
-| NV - Nevada
-| NH - New Hampshire
-| NJ - New Jersey
-| NM - New Mexico
-| NC - North Dakota
-| ND - North Dakota
-| NY - New York
-| OH - Ohio
-| OK - Oklahoma
-| OR - Oregon
-| PA - Pennsylvania
-| RI - Rhode Island
-| SC - South Carolina
-| SD - South Dakota
-| TN - Tennessee
-| UT - Utah
-| VT - Vermont
-| VA - Virginia
-| WA - Washington
-| WV - West Virginia
-| WI - Wisconsin
-| WY - Wyoming
-| PR - Puerto Rico
-| GU - Guam
-| AS - American Samoa
