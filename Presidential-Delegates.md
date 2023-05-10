@@ -44,7 +44,7 @@ CO R:<BR>
 
 **CT - Connecticut**<BR>
 CT Law:<BR>
-CT D:<BR>
+CT D: https://ctdems.org/your-party/committee-information<BR>
 CT R:<BR>
 
 **DE - Delaware**<BR> 
