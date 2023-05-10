@@ -34,70 +34,242 @@ CA Law:<BR>
 CA D: https://cadem.org/democratic-national-convention<BR>
 CA R:<BR>
 
-CO - Colorado | 
-CT - Connecticut | 
+**CO - Colorado**<BR>
+CO Law:<BR>
+CO D:<BR>
+CO R:<BR>
 
-DE - Delaware<BR> 
+**CT - Connecticut**<BR>
+CT Law:<BR>
+CT D:<BR>
+CT R:<BR>
+
+**DE - Delaware**<BR> 
 DE Law:<BR>
 DE D: https://www.deldems.org/DNC2024<BR>
 DE R: <BR>
 
-DC - District of Columbia | 
-FL - Florida | 
-GA - Georgia | 
-HI - Hawaii | 
-ID - Idaho | 
-IL - Illinois | 
-IN - Indiana | 
-IA - Iowa | 
-KS - Kansas | 
-KY - Kentucky | 
-LA - Louisiana | 
-ME - Maine | 
-MD - Maryland | 
-MA - Massachusetts | 
-MI - Michigan | 
-MN - Minnesota | 
-MS - Mississippi | 
-MO - Missouri | 
-MT - Montana | 
-NE - Nebraska | 
-NV - Nevada | 
-NH - New Hampshire | 
-NJ - New Jersey | 
-NM - New Mexico | 
-NC - North Dakota | 
-ND - North Dakota | 
+**DC - District of Columbia**<BR>
+DC Law:<BR>
+DC D:<BR>
+DC R:<BR>
 
-NY - New York:<BR>
+**FL - Florida**<BR>
+FL Law:<BR>
+FL D:<BR>
+FL R:<BR>
+
+**GA - Georgia**<BR>
+GA Law:<BR>
+GA D:<BR>
+GA R:<BR>
+
+**HI - Hawaii**<BR>
+HI Law:<BR>
+HI D:<BR>
+HI R:<BR>
+
+**ID - Idaho**<BR>
+ID Law:<BR>
+ID D:<BR>
+ID R:<BR>
+
+**IL - Illinois**<BR>
+IL Law:<BR>
+IL D:<BR>
+IL R:<BR>
+
+**IN - Indiana**<BR>
+IN Law:<BR>
+IN D:<BR>
+IN R:<BR>
+ 
+**IA - Iowa**<BR>
+IA Law:<BR>
+IA D:<BR>
+IA R:<BR>
+
+**KY - Kansas**<BR>
+KY Law:<BR>
+KY D:<BR>
+KY R:<BR>
+
+**KY - Kentucky**<BR>
+KY Law:<BR>
+KY D:<BR>
+KY R:<BR>
+
+**LA - Louisiana**<BR>
+LA Law:<BR>
+LA D:<BR>
+LA R:<BR>
+
+**ME - Maine**<BR>
+ME Law:<BR>
+ME D:<BR>
+ME R:<BR>
+
+**MD - Maryland**<BR>
+MD Law:<BR>
+MD D:<BR>
+MD R:<BR>
+
+**MA - Massachusetts**<BR>
+MA Law:<BR>
+MA D:<BR>
+MA R:<BR>
+
+**MI - Michigan**<BR>
+MI Law:<BR>
+MI D:<BR>
+MI R:<BR>
+
+**MN - Minnesota**<BR>
+MN Law:<BR>
+MN D:<BR>
+MN R:<BR>
+
+**MS - Mississippi**<BR>
+MS Law:<BR>
+MS D:<BR>
+MS R:<BR>
+
+**MO - Missouri**<BR>
+MO Law:<BR>
+MO D:<BR>
+MO R:<BR>
+
+**MT - Montana**<BR>
+MT Law:<BR>
+MT D:<BR>
+MT R:<BR>
+
+**NE - Nebraska**<BR>
+NE Law:<BR>
+NE D:<BR>
+NE R:<BR>
+
+**NV - Nevada**<BR>
+NV Law:<BR>
+NV D:<BR>
+NV R:<BR>
+
+**NH - New Hampshire**<BR>
+NH Law:<BR>
+NH D:<BR>
+NH R:<BR>
+
+**NJ - New Jersey**<BR>
+NJ Law:<BR>
+NJ D:<BR>
+NJ R:<BR>
+
+**NM - New Mexico**<BR>
+NM Law:<BR>
+NM D:<BR>
+NM R:<BR>
+
+**NC - North Dakota**<BR>
+NC Law:<BR>
+NC D:<BR>
+NC R:<BR>
+
+**ND - North Dakota**<BR>
+ND Law:<BR>
+ND D:<BR>
+ND R:<BR>
+
+**NY - New York:<BR>
 NY Law:<BR>
 NY D: https://www.nydems.org/delegates<BR>
 NY R:<BR>
 
-OH - Ohio | 
-OK - Oklahoma | 
+**OH - Ohio**<BR>
+OH Law:<BR>
+OH D:<BR>
+OH R:<BR>
 
-OR - Oregon<BR>
+**OK - Oklahoma**<BR>
+OK Law:<BR>
+OK D:<BR>
+OK R:<BR>
+
+**OR - Oregon<BR>
 OR Law: <BR>
 OR D:<BR>
 OR R:<BR>
 
-PA - Pennsylvania | 
-RI - Rhode Island | 
-SC - South Carolina | 
-SD - South Dakota | 
+**PA - Pennsylvania**<BR>
+PA Law:<BR>
+PA D:<BR>
+PA R:<BR>
 
-TN: https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates<BR>
+**RI - Rhode Island**<BR>
+RI Law:<BR>
+RI D:<BR>
+RI R:<BR>
+
+**SC - South Carolina**<BR>
+SC Law:<BR>
+SC D:<BR>
+SC R:<BR>
+
+**SD - South Dakota**<BR>
+SD Law:<BR>
+SD D:<BR>
+SD R:<BR>
+
+**TN - T**<BR>
+TN Law: https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates<BR>
 TN D: https://www.tndp.org/delegateselection<BR>
 TN R:<BR>
 
-UT - Utah | 
-VT - Vermont | 
-VA - Virginia | 
-WA - Washington | 
-WV - West Virginia |
-WI - Wisconsin | 
-WY - Wyoming | 
-PR - Puerto Rico | 
-GU - Guam | 
-AS - American Samoa
+**UT - Utah**<BR>
+UT Law:<BR>
+UT D:<BR>
+UT R:<BR>
+
+**VT - Vermont**<BR>
+VT Law:<BR>
+VT D:<BR>
+VT R:<BR>
+
+**VA - Virginia**<BR>
+VA Law:<BR>
+VA D:<BR>
+VA R:<BR>
+
+**WA - Washington**<BR>
+WA Law:<BR>
+WA D:<BR>
+WA R:<BR>
+
+**WV - West Virginia**<BR>
+WV Law:<BR>
+WV D:<BR>
+WV R:<BR>
+
+**WI - Wisconsin**<BR>
+WI Law:<BR>
+WI D:<BR>
+WI R:<BR>
+
+**WY - Wyoming**<BR>
+WY Law:<BR>
+WY D:<BR>
+WY R:<BR>
+
+**PR - Puerto Rico**<BR>
+PR Law:<BR>
+PR D:<BR>
+PR R:<BR>
+
+**GU - Guam**<BR>
+GU Law:<BR>
+GU D:<BR>
+GU R:<BR>
+
+**AS - American Samoa**<BR>
+AS Law:<BR>
+AS D:<BR>
+AS R:<BR>
