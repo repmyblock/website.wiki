@@ -7,6 +7,8 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 **Green papers calendar:** https://www.thegreenpapers.com/P24/events.phtml<BR>
 
 **National D:** <BR>
+**Ballotpedia:** https://ballotpedia.org/Democratic_delegate_rules,_2024<BR>
+
 **National R:** <BR>
 
 | | | Democrat | Republican | 
@@ -35,7 +37,7 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |MD - Maryland|[Law]()|[GP](https://www.thegreenpapers.com/P24/MD-D) - [DSP](https://mddems.org/your-party/public-2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/MD-R) - DSP|
 |MA - Massachusetts|[Law]()|[GP](https://www.thegreenpapers.com/P24/MA-D) - [DSP](https://massdems.org/massdems-convention)|[GP](https://www.thegreenpapers.com/P24/MA-R) - DSP|
 |MI - Michigan|[Law]()|[GP](https://www.thegreenpapers.com/P24/MI-D) - [DSP](https://michigandems.com/national-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/MI-R) - DSP|
-|MN - Minnesota|[Law]()|[GP](https://www.thegreenpapers.com/P24/MN-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/MN-R) - DSP|
+|MN - Minnesota|[Law]()|[GP](https://www.thegreenpapers.com/P24/MN-D) - [DSP](https://dfl.org/ndsp)|[GP](https://www.thegreenpapers.com/P24/MN-R) - DSP|
 |MS - Mississippi|[Law]()|[GP](https://www.thegreenpapers.com/P24/MS-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/MS-R) - DSP|
 |MO - Missouri|[Law]()|[GP](https://www.thegreenpapers.com/P24/MO-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/MO-R) - DSP|
 |NE - Nebraska|[Law]()|[GP](https://www.thegreenpapers.com/P24/NE-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NE-R) - DSP|
