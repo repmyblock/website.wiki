@@ -3,6 +3,8 @@ Dropbox with RNC Rules: https://www.dropbox.com/sh/x63az7c001f3pac/AAA5aBM_V6MZg
 
 Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDOndVKpJrTOC4m5ECaX0yQ/edit?usp=sharing<BR>
 
+Green papers: https://www.thegreenpapers.com/P24/<BR>
+
 National D: <BR>
 National R: <BR>
 
@@ -36,7 +38,7 @@ CA R:<BR>
 
 **CO - Colorado**<BR>
 CO Law:<BR>
-CO D:<BR>
+CO D: https://www.coloradodems.org/dsp<BR>
 CO R:<BR>
 
 **CT - Connecticut**<BR>
