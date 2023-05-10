@@ -84,7 +84,7 @@ IL R:<BR>
 
 **IN - Indiana**<BR>
 IN Law:<BR>
-IN D:<BR>
+IN D: https://www.indems.org/dsp-2<BR>
 IN R:<BR>
  
 **IA - Iowa**<BR>
@@ -94,12 +94,12 @@ IA R:<BR>
 
 **KY - Kansas**<BR>
 KY Law:<BR>
-KY D:<BR>
+KY D: https://kansasdems.org/2024-delegate-selection-plan<BR>
 KY R:<BR>
 
 **KY - Kentucky**<BR>
 KY Law:<BR>
-KY D:<BR>
+KY D: https://kydemocrats.org/about/2024-delegate-selection-plan<BR>
 KY R:<BR>
 
 **LA - Louisiana**<BR>
