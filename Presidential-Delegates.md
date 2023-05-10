@@ -19,7 +19,7 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |CA - California|[Law]()|[GP](https://www.thegreenpapers.com/P24/CA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/CA-R) - DSP|
 |CO - Colorado|[Law]()|[GP](https://www.thegreenpapers.com/P24/CO-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/CO-R) - DSP|
 |CT - Connecticut|[Law]()|[GP](https://www.thegreenpapers.com/P24/CT-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/CT-R) - DSP|
-|DE - Delaware||[Law]()|[GP](https://www.thegreenpapers.com/P24/DE-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/DE-R) - DSP|
+|DE - Delaware|[Law]()|[GP](https://www.thegreenpapers.com/P24/DE-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/DE-R) - DSP|
 |DC - District of Columbia|[Law]()|[GP](https://www.thegreenpapers.com/P24/DC-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/DC-R) - DSP|
 |FL - Florida|[Law]()|[GP](https://www.thegreenpapers.com/P24/FL-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/FL-R) - DSP|
 |GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
