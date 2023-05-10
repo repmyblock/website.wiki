@@ -20,6 +20,9 @@ AK D: https://alaskademocrats.org/party-documents/delegate-selection-plan<BR>
 AK R:<BR>
 
 AZ -Arizona<BR> 
+AZ Law:<BR>
+AZ D: https://azdem.org/dnc-delegate-selection<BR>
+AZ R:<BR>
 
 AR - Arkansas<BR> 
 
