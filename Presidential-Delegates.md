@@ -9,8 +9,8 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 **National D:** <BR>
 **National R:** <BR>
 
-| | Democrat | Republican | 
-| ------------- | ------------- | ------------- |
+| | | Democrat | Republican | 
+| --- |---  | ---  | ---  |
 | AB - Abroad [Law]() | [GP]() [DSP](https://www.democratsabroad.org/dsp_members_apemea) | [GP](https://www.thegreenpapers.com/P24/AL-R) [DSP](https://www.democratsabroad.org/dsp_members_apemea) | 
 | AL - Alabama | Democrat | [Green Paper](https://www.thegreenpapers.com/P24/AL-D) | Republican | [Green Paper](https://www.thegreenpapers.com/P24/AL-R) | 
 | AK - Alaska|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)
