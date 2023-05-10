@@ -179,7 +179,7 @@ ND Law:<BR>
 ND D:<BR>
 ND R:<BR>
 
-**NY - New York:<BR>
+**NY - New York**<BR>
 NY Law:<BR>
 NY D: https://www.nydems.org/delegates<BR>
 NY R:<BR>
