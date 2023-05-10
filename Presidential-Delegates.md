@@ -3,11 +3,11 @@ Dropbox with RNC Rules: https://www.dropbox.com/sh/x63az7c001f3pac/AAA5aBM_V6MZg
 
 Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDOndVKpJrTOC4m5ECaX0yQ/edit?usp=sharing<BR>
 
-Green papers: https://www.thegreenpapers.com/P24/<BR>
-Green papers calendar: https://www.thegreenpapers.com/P24/events.phtml<BR>
+**Green papers:** https://www.thegreenpapers.com/P24/<BR>
+**Green papers calendar:** https://www.thegreenpapers.com/P24/events.phtml<BR>
 
-National D: <BR>
-National R: <BR>
+**National D:** <BR>
+**National R:** <BR>
 
 **AB - Abroad**<BR> 
 AB Law: 
