@@ -6,22 +6,89 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 National D: <BR>
 National R: <BR>
 
-CA:<BR>
+Abroad |
+
+AL - Alabama | 
+AL D: https://aldemocrats.org/2024-alabama-delegate-selection-plan<BR>
+AL R:<BR>
+
+AK - Alaska | 
+AK Law:<BR>
+AK D: https://alaskademocrats.org/party-documents/delegate-selection-plan<BR>
+AK R:<BR>
+
+AZ -Arizona | 
+AR - Arkansas | 
+
+CA - California<BR>
+CA Law:<BR>
 CA D: https://cadem.org/democratic-national-convention<BR>
 CA R:<BR>
 
-DE:<BR> 
+CO - Colorado | 
+CT - Connecticut | 
+
+DE - Delaware<BR> 
+DE Law:<BR>
 DE D: https://www.deldems.org/DNC2024<BR>
 DE R: <BR>
 
-NY:<BR>
+DC - District of Columbia | 
+FL - Florida | 
+GA - Georgia | 
+HI - Hawaii | 
+ID - Idaho | 
+IL - Illinois | 
+IN - Indiana | 
+IA - Iowa | 
+KS - Kansas | 
+KY - Kentucky | 
+LA - Louisiana | 
+ME - Maine | 
+MD - Maryland | 
+MA - Massachusetts | 
+MI - Michigan | 
+MN - Minnesota | 
+MS - Mississippi | 
+MO - Missouri | 
+MT - Montana | 
+NE - Nebraska | 
+NV - Nevada | 
+NH - New Hampshire | 
+NJ - New Jersey | 
+NM - New Mexico | 
+NC - North Dakota | 
+ND - North Dakota | 
+
+NY - New York:<BR>
+NY Law:<BR>
 NY D: https://www.nydems.org/delegates<BR>
 NY R:<BR>
+
+OH - Ohio | 
+OK - Oklahoma | 
+
+OR - Oregon<BR>
+OR Law: <BR>
+OR D:<BR>
+OR R:<BR>
+
+PA - Pennsylvania | 
+RI - Rhode Island | 
+SC - South Carolina | 
+SD - South Dakota | 
 
 TN: https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates<BR>
 TN D: https://www.tndp.org/delegateselection<BR>
 TN R:<BR>
 
-OR: <BR>
-OR D:<BR>
-OR R:<BR>
+UT - Utah | 
+VT - Vermont | 
+VA - Virginia | 
+WA - Washington | 
+WV - West Virginia |
+WI - Wisconsin | 
+WY - Wyoming | 
+PR - Puerto Rico | 
+GU - Guam | 
+AS - American Samoa
