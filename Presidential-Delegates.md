@@ -104,7 +104,7 @@ KY R:<BR>
 
 **LA - Louisiana**<BR>
 LA Law:<BR>
-LA D:<BR>
+LA D: https://louisianademocrats.org/delegate <I>(2020)</I><BR>
 LA R:<BR>
 
 **ME - Maine**<BR>
