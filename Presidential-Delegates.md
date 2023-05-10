@@ -6,11 +6,11 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 National D: <BR>
 National R: <BR>
 
-AB - Abroad<BR> 
-AB D:<BR> 
+**AB - Abroad**<BR> 
+AB D: https://www.democratsabroad.org/dsp_members_apemea<BR> 
 AB R:<BR> 
 
-AL - Alabama<BR> 
+**AL - Alabama**<BR> 
 AL D: https://aldemocrats.org/2024-alabama-delegate-selection-plan<BR>
 AL R:<BR>
 
