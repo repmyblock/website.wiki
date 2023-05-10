@@ -14,19 +14,22 @@ AB R:<BR>
 AL D: https://aldemocrats.org/2024-alabama-delegate-selection-plan<BR>
 AL R:<BR>
 
-AK - Alaska<BR> 
+**AK - Alaska**<BR> 
 AK Law:<BR>
 AK D: https://alaskademocrats.org/party-documents/delegate-selection-plan<BR>
 AK R:<BR>
 
-AZ -Arizona<BR> 
+**AZ - Arizona**<BR> 
 AZ Law:<BR>
 AZ D: https://azdem.org/dnc-delegate-selection<BR>
 AZ R:<BR>
 
-AR - Arkansas<BR> 
+**AR - Arkansas**<BR> 
+AR Law:<BR>
+AR D: https://www.arkdems.org<BR>
+AR R:<BR>
 
-CA - California<BR>
+**CA - California**<BR>
 CA Law:<BR>
 CA D: https://cadem.org/democratic-national-convention<BR>
 CA R:<BR>
