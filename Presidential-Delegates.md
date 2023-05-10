@@ -9,12 +9,10 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 **National D:** <BR>
 **National R:** <BR>
 
-| AB - Abroead  | Democrat | Republican | 
-| ------------- | ------------- | ------------- | ------------- |
+| AB - Abroead  | Democrat | Democrat | Republican | Republican | 
+| ------------- | ------------- | ------------- | ------------- |------------- |
 | AB - Abroead  | Democrat | Green Paper | Republican | Green Paper | 
-
-| AB - Abroad | [Content Cell](https://www.democratsabroad.org/dsp_members_apemea)  |
-| Content Cell  | Content Cell  |
+| AB - Abroad | [Content Cell](https://www.democratsabroad.org/dsp_members_apemea)  | Content Cell  | Content Cell  | Content Cell| 
 
 **AB - Abroad**<BR> 
 AB Law: <BR>
