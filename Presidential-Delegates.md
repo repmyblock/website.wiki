@@ -13,10 +13,19 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 | --- |---  | ---  | ---  |
 |AB - Abroad|[Law]()|[GP]() - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/AL-R) - [DSP]() | 
 |AL - Alabama|[Law]()|[GP](https://www.thegreenpapers.com/P24/AL-D) - [DSP](https://aldemocrats.org/2024-alabama-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AL-R) - DSP| 
-| AK - Alaska|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)
-|Republican |[Green Paper](https://www.thegreenpapers.com/P24/AK-R)| 
-AB R Green Paper: <BR>
-| AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)
+|AK - Alaska|[AB Law]()|[Delegate Plan](https://alaskademocrats.org/party-documents/delegate-selection-plan)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)|Republican |[Green Paper](https://www.thegreenpapers.com/P24/AK-R)| 
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+|AL - Alabama|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-
+
+
+D)
 |Republican | [Green Paper](https://www.thegreenpapers.com/P24/AK-R) | 
 AL Law: <BR>
 AL D: - 
@@ -26,7 +35,7 @@ AL R Green Paper: https://www.thegreenpapers.com/P24/AL-R<BR>
 | AK - Alaska|[AB Law]()|[Delegate Plan](https://www.democratsabroad.org/dsp_members_apemea)|[Green Paper](https://www.thegreenpapers.com/P24/AK-D)
 |Republican | [Green Paper](https://www.thegreenpapers.com/P24/AK-R) | 
 AK Law:<BR>
-AK D: https://alaskademocrats.org/party-documents/delegate-selection-plan<BR>
+AK D: <BR>
 AK D: Green Paper: https://www.thegreenpapers.com/P24/AK-D<BR>
 AK R:<BR>
 AK R: Green Paper: https://www.thegreenpapers.com/P24/AK-R<BR>
