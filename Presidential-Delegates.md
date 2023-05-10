@@ -13,7 +13,6 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | AB - Abroead  | Democrat | Green Paper | Republican | Green Paper | 
 | AB - Abroad |  | [Content Cell](https://www.democratsabroad.org/dsp_members_apemea)   | Content Cell  | [Content Cell](https://www.democratsabroad.org/dsp_members_apemea) | 
-
 | AL - Alabama | Democrat | [Green Paper](https://www.thegreenpapers.com/P24/AL-D) | Republican | [Green Paper](https://www.thegreenpapers.com/P24/AL-R) | 
 
 
