@@ -54,7 +54,7 @@ DE R: <BR>
 
 **DC - District of Columbia**<BR>
 DC Law:<BR>
-DC D:<BR>
+DC D: https://www.dcdemocraticparty.org/run-for-delegate<BR>
 DC R:<BR>
 
 **FL - Florida**<BR>
