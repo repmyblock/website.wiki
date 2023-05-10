@@ -275,7 +275,7 @@ OK D Green Paper: https://www.thegreenpapers.com/P24/OK-D<BR>
 OK R:<BR>
 OK R Green Paper: https://www.thegreenpapers.com/P24/OK-R<BR>
 
-**OR - Oregon<BR>
+**OR - Oregon**<BR>
 OR Law: <BR>
 OR D:<BR>
 OR D Green Paper: https://www.thegreenpapers.com/P24/OR-D<BR>
