@@ -17,7 +17,7 @@ AB R:<BR>
 AB R Green Paper: <BR>
 
 **AL - Alabama**<BR> 
-AL Law: 
+AL Law: <BR>
 AL D: https://aldemocrats.org/2024-alabama-delegate-selection-plan<BR>
 AL D Green Paper: https://www.thegreenpapers.com/P24/AL-D<BR>
 AL R:<BR>
