@@ -59,7 +59,7 @@ DC R:<BR>
 
 **FL - Florida**<BR>
 FL Law:<BR>
-FL D:<BR>
+FL D: https://www.floridadems.org/delegateplan<BR>
 FL R:<BR>
 
 **GA - Georgia**<BR>
