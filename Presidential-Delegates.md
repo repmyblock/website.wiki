@@ -6,19 +6,22 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 National D: <BR>
 National R: <BR>
 
-Abroad |
+AB - Abroad<BR> 
+AB D:<BR> 
+AB R:<BR> 
 
-AL - Alabama | 
+AL - Alabama<BR> 
 AL D: https://aldemocrats.org/2024-alabama-delegate-selection-plan<BR>
 AL R:<BR>
 
-AK - Alaska | 
+AK - Alaska<BR> 
 AK Law:<BR>
 AK D: https://alaskademocrats.org/party-documents/delegate-selection-plan<BR>
 AK R:<BR>
 
-AZ -Arizona | 
-AR - Arkansas | 
+AZ -Arizona<BR> 
+
+AR - Arkansas<BR> 
 
 CA - California<BR>
 CA Law:<BR>
