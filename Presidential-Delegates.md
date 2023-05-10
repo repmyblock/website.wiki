@@ -64,22 +64,22 @@ FL R:<BR>
 
 **GA - Georgia**<BR>
 GA Law:<BR>
-GA D:<BR>
+GA D: https://www.georgiademocrat.org/delegate-selection-plan<BR>
 GA R:<BR>
 
 **HI - Hawaii**<BR>
 HI Law:<BR>
-HI D:<BR>
+HI D: https://www.hawaiidemocrats.org<BR>
 HI R:<BR>
 
 **ID - Idaho**<BR>
 ID Law:<BR>
-ID D:<BR>
+ID D: https://idahodems.org<BR>
 ID R:<BR>
 
 **IL - Illinois**<BR>
 IL Law:<BR>
-IL D:<BR>
+IL D: https://ildems.com/delegate-selection<BR>
 IL R:<BR>
 
 **IN - Indiana**<BR>
@@ -89,7 +89,7 @@ IN R:<BR>
  
 **IA - Iowa**<BR>
 IA Law:<BR>
-IA D:<BR>
+IA D: https://iowademocrats.org/delegate-selection-plan-23<BR>
 IA R:<BR>
 
 **KY - Kansas**<BR>
