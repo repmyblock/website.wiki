@@ -103,7 +103,8 @@ KY D: https://kydemocrats.org/about/2024-delegate-selection-plan<BR>
 KY R:<BR>
 
 **LA - Louisiana**<BR>
-LA Law:<BR>
+LA Law: https://www.sos.la.gov/ElectionsAndVoting/PublishedDocuments/ElectionsCalendar2024.pdf<BR>
+LA Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
 LA D: https://louisianademocrats.org/delegate <I>(2020)</I><BR>
 LA R:<BR>
 
