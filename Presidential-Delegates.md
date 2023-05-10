@@ -14,15 +14,15 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |AB - Abroad|[Law]()|GP - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|GP - DSP| 
 |AL - Alabama|[Law]()|[GP](https://www.thegreenpapers.com/P24/AL-D) - [DSP](https://aldemocrats.org/2024-alabama-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AL-R) - DSP| 
 |AK - Alaska|[Law]()|[GP](https://www.thegreenpapers.com/P24/AK-D) - [DSP](https://alaskademocrats.org/party-documents/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AK-R)- DSP| 
-|AZ - Arizona|[Law]()|[GP](https://www.thegreenpapers.com/P24/AZ-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/AZ-R) - DSP|
-|AR - Arkansas|[Law]()|[GP](https://www.thegreenpapers.com/P24/AR-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/AR-R) - DSP|
-|CA - California|[Law]()|[GP](https://www.thegreenpapers.com/P24/CA-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/CA-R) - DSP|
-|CO - Colorado|[Law]()|[GP](https://www.thegreenpapers.com/P24/CO-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/CO-R) - DSP|
-|CT - Connecticut|[Law]()|[GP](https://www.thegreenpapers.com/P24/CT-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/CT-R) - DSP|
-|DE - Delaware||[Law]()|[GP](https://www.thegreenpapers.com/P24/DE-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/DE-R) - DSP|
-|DC - District of Columbia|[Law]()|[GP](https://www.thegreenpapers.com/P24/DC-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/DC-R) - DSP|
-|FL - Florida|[Law]()|[GP](https://www.thegreenpapers.com/P24/FL-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/FL-R) - DSP|
-|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
+|AZ - Arizona|[Law]()|[GP](https://www.thegreenpapers.com/P24/AZ-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/AZ-R) - DSP|
+|AR - Arkansas|[Law]()|[GP](https://www.thegreenpapers.com/P24/AR-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/AR-R) - DSP|
+|CA - California|[Law]()|[GP](https://www.thegreenpapers.com/P24/CA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/CA-R) - DSP|
+|CO - Colorado|[Law]()|[GP](https://www.thegreenpapers.com/P24/CO-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/CO-R) - DSP|
+|CT - Connecticut|[Law]()|[GP](https://www.thegreenpapers.com/P24/CT-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/CT-R) - DSP|
+|DE - Delaware||[Law]()|[GP](https://www.thegreenpapers.com/P24/DE-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/DE-R) - DSP|
+|DC - District of Columbia|[Law]()|[GP](https://www.thegreenpapers.com/P24/DC-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/DC-R) - DSP|
+|FL - Florida|[Law]()|[GP](https://www.thegreenpapers.com/P24/FL-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/FL-R) - DSP|
+|GA - Georgia|[Law]()|[GP](https://www.thegreenpapers.com/P24/GA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GA-R) - DSP|
 
 
 
