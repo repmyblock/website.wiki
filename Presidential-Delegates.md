@@ -33,51 +33,51 @@ AK R: Green Paper: https://www.thegreenpapers.com/P24/AK-R<BR>
 **AZ - Arizona**<BR> 
 AZ Law:<BR>
 AZ D: https://azdem.org/dnc-delegate-selection<BR>
-AZ D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+AZ D Green Paper: https://www.thegreenpapers.com/P24/AZ-D<BR>
 AZ R:<BR>
-AZ R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+AZ R Green Paper: https://www.thegreenpapers.com/P24/AZ-R<BR>
 
 **AR - Arkansas**<BR> 
 AR Law:<BR>
 AR D: https://www.arkdems.org<BR>
-AR D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+AR D Green Paper: https://www.thegreenpapers.com/P24/AR-D<BR>
 AR R:<BR>
-AR R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+AR R Green Paper: https://www.thegreenpapers.com/P24/AR-R<BR>
 
 **CA - California**<BR>
 CA Law:<BR>
 CA D: https://cadem.org/democratic-national-convention<BR>
-CA D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+CA D Green Paper: https://www.thegreenpapers.com/P24/CA-D<BR>
 CA R:<BR>
-CA R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+CA R Green Paper: https://www.thegreenpapers.com/P24/CA-R<BR>
 
 **CO - Colorado**<BR>
 CO Law:<BR>
 CO D: https://www.coloradodems.org/dsp<BR>
-CO D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+CO D Green Paper: https://www.thegreenpapers.com/P24/CO-D<BR>
 CO R:<BR>
-CO R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+CO R Green Paper: https://www.thegreenpapers.com/P24/CO-R<BR>
 
 **CT - Connecticut**<BR>
 CT Law:<BR>
 CT D: https://ctdems.org/your-party/committee-information<BR>
-CT D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+CT D Green Paper: https://www.thegreenpapers.com/P24/CT-D<BR>
 CT R:<BR>
-CT R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+CT R Green Paper: https://www.thegreenpapers.com/P24/CT-R<BR>
 
 **DE - Delaware**<BR> 
 DE Law:<BR>
 DE D: https://www.deldems.org/DNC2024<BR>
-DE D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+DE D Green Paper: https://www.thegreenpapers.com/P24/DE-D<BR>
 DE R: <BR>
-DE R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+DE R Green Paper: https://www.thegreenpapers.com/P24/DE-R<BR>
 
 **DC - District of Columbia**<BR>
 DC Law:<BR>
 DC D: https://www.dcdemocraticparty.org/run-for-delegate<BR>
-DC D Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+DC D Green Paper: https://www.thegreenpapers.com/P24/DC-D<BR>
 DC R:<BR>
-DC R Green Paper: https://www.thegreenpapers.com/P24/LA-D<BR>
+DC R Green Paper: https://www.thegreenpapers.com/P24/DC-R<BR>
 
 **FL - Florida**<BR>
 FL Law:<BR>
