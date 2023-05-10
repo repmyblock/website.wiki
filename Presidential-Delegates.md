@@ -310,7 +310,7 @@ SD D Green Paper: https://www.thegreenpapers.com/P24/SD-D<BR>
 SD R:<BR>
 SD R Green Paper: https://www.thegreenpapers.com/P24/SD-R<BR>
 
-**TN - T**<BR>
+**TN - Tennessee**<BR>
 TN Law: https://sos.tn.gov/elections/guides/qualifying-procedures-for-presidential-delegates<BR>
 TN D: https://www.tndp.org/delegateselection<BR>
 TN D Green Paper: https://www.thegreenpapers.com/P24/TN-D<BR>
