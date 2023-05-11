@@ -42,17 +42,17 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |MO - Missouri|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Missouri,_2024)|[GP](https://www.thegreenpapers.com/P24/MO-D) - [DSP](https://www.missouridemocrats.org/delegate-selection)|[GP](https://www.thegreenpapers.com/P24/MO-R) - DSP|\
 |MT - Montana|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Montana,_2024)|[GP](https://www.thegreenpapers.com/P24/MT-D) - [DSP](https://www.missouridemocrats.org/delegate-selection)|[GP](https://www.thegreenpapers.com/P24/MT-R) - DSP|
 |NE - Nebraska|[Law]()|[GP](https://www.thegreenpapers.com/P24/NE-D) - [DSP](https://nebraskademocrats.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/NE-R) - DSP|
-|NV - Nevada|[Law]()|[GP](https://www.thegreenpapers.com/P24/NV-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NV-R) - DSP|
-|NH - New Hampshire|[Law]()|[GP](https://www.thegreenpapers.com/P24/NH-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NH-R) - DSP|
-|NJ - New Jersey|[Law]()|[GP](https://www.thegreenpapers.com/P24/NJ-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NJ-R) - DSP|
-|NM - New Mexico|[Law]()|[GP](https://www.thegreenpapers.com/P24/NM-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NM-R) - DSP|
-|NC - North Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/NC-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NC-R) - DSP|
-|ND - North Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/ND-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/ND-R) - DSP|
-|NY - New York|[Law]()|[GP](https://www.thegreenpapers.com/P24/NY-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NY-R) - DSP|
-|OH - Ohio|[Law]()|[GP](https://www.thegreenpapers.com/P24/OH-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/OH-R) - DSP|
-|OK - Oklahoma|[Law]()|[GP](https://www.thegreenpapers.com/P24/OK-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/OK-R) - DSP|
-|OR - Oregon|[Law]()|[GP](https://www.thegreenpapers.com/P24/OR-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/OR-R) - DSP|
-|PA - Pennsylvania|[Law]()|[GP](https://www.thegreenpapers.com/P24/PA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/PA-R) - DSP|
+|NV - Nevada|[Law]()|[GP](https://www.thegreenpapers.com/P24/NV-D) - [DSP](https://nvdems.com/24dsp)|[GP](https://www.thegreenpapers.com/P24/NV-R) - DSP|
+|NH - New Hampshire|[Law]()|[GP](https://www.thegreenpapers.com/P24/NH-D) - [DSP](https://www.nhdp.org/2024delegateselectionplan)|[GP](https://www.thegreenpapers.com/P24/NH-R) - DSP|
+|NJ - New Jersey|[Law]()|[GP](https://www.thegreenpapers.com/P24/NJ-D) - [DSP](https://www.njdems.org/dsp-2024)|[GP](https://www.thegreenpapers.com/P24/NJ-R) - DSP|
+|NM - New Mexico|[Law]()|[GP](https://www.thegreenpapers.com/P24/NM-D) - [DSP](https://nmdemocrats.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/NM-R) - DSP|
+|NC - North Carolina|[Law]()|[GP](https://www.thegreenpapers.com/P24/NC-D) - [DSP](https://www.ncdp.org/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/NC-R) - DSP|
+|ND - North Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/ND-D) - [DSP](https://demnpl.com/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/ND-R) - DSP|
+|NY - New York|[Law]()|[GP](https://www.thegreenpapers.com/P24/NY-D) - [DSP](https://www.nydems.org/delegates)|[GP](https://www.thegreenpapers.com/P24/NY-R) - DSP|
+|OH - Ohio|[Law]()|[GP](https://www.thegreenpapers.com/P24/OH-D) - [DSP](https://ohiodems.org/2024-delegate-selection-and-affirmative-action-equity-and-inclusion-plan)|[GP](https://www.thegreenpapers.com/P24/OH-R) - DSP|
+|OK - Oklahoma|[Law]()|[GP](https://www.thegreenpapers.com/P24/OK-D) - [DSP](https://okdemocrats.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/OK-R) - DSP|
+|OR - Oregon|[Law]()|[GP](https://www.thegreenpapers.com/P24/OR-D) - [DSP](https://dpo.org/2024-democratic-national-convention)|[GP](https://www.thegreenpapers.com/P24/OR-R) - DSP|
+|PA - Pennsylvania|[Law]()|[GP](https://www.thegreenpapers.com/P24/PA-D) - [DSP](https://www.padems.com/pa-dems-unveil-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/PA-R) - DSP|
 |RI - Rhode Island|[Law]()|[GP](https://www.thegreenpapers.com/P24/RI-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/RI-R) - DSP|
 |SC - South Carolina|[Law]()|[GP](https://www.thegreenpapers.com/P24/SC-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/SC-R) - DSP|
 |SD - South Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/SD-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/SD-R) - DSP|
