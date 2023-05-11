@@ -39,8 +39,9 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |MI - Michigan|[Law]()|[GP](https://www.thegreenpapers.com/P24/MI-D) - [DSP](https://michigandems.com/national-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/MI-R) - DSP|
 |MN - Minnesota|[Law]()|[GP](https://www.thegreenpapers.com/P24/MN-D) - [DSP](https://dfl.org/ndsp)|[GP](https://www.thegreenpapers.com/P24/MN-R) - DSP|
 |MS - Mississippi|[Law]()|[GP](https://www.thegreenpapers.com/P24/MS-D) - [DSP](https://www.mississippidemocrats.org/)|[GP](https://www.thegreenpapers.com/P24/MS-R) - DSP|
-|MO - Missouri|[Law]() - [Bp](https://ballotpedia.org/Presidential_election_in_Missouri,_2024)|[GP](https://www.thegreenpapers.com/P24/MO-D) - [DSP](https://www.missouridemocrats.org/delegate-selection)|[GP](https://www.thegreenpapers.com/P24/MO-R) - DSP|
-|NE - Nebraska|[Law]()|[GP](https://www.thegreenpapers.com/P24/NE-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NE-R) - DSP|
+|MO - Missouri|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Missouri,_2024)|[GP](https://www.thegreenpapers.com/P24/MO-D) - [DSP](https://www.missouridemocrats.org/delegate-selection)|[GP](https://www.thegreenpapers.com/P24/MO-R) - DSP|\
+|MT - Montana|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Montana,_2024)|[GP](https://www.thegreenpapers.com/P24/MO-D) - [DSP](https://www.missouridemocrats.org/delegate-selection)|[GP](https://www.thegreenpapers.com/P24/MO-R) - DSP|
+|NE - Nebraska|[Law]()|[GP](https://www.thegreenpapers.com/P24/NE-D) - [DSP](https://nebraskademocrats.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/NE-R) - DSP|
 |NV - Nevada|[Law]()|[GP](https://www.thegreenpapers.com/P24/NV-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NV-R) - DSP|
 |NH - New Hampshire|[Law]()|[GP](https://www.thegreenpapers.com/P24/NH-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NH-R) - DSP|
 |NJ - New Jersey|[Law]()|[GP](https://www.thegreenpapers.com/P24/NJ-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/NJ-R) - DSP|
