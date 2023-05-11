@@ -60,11 +60,11 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |UT - Utah|[Law]()|[GP](https://www.thegreenpapers.com/P24/UT-D) - [DSP](https://utahdemocrats.org/24-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/UT-R) - DSP|
 |VT - Vermont|[Law]()|[GP](https://www.thegreenpapers.com/P24/VT-D) - [DSP](https://www.vtdemocrats.org/delegate-plan)|[GP](https://www.thegreenpapers.com/P24/VT-R) - DSP|
 |VA - Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/VA-D) - [DSP](https://vademocrats.org/delegateselection)|[GP](https://www.thegreenpapers.com/P24/VA-R) - DSP|
-|WA - Washington|[Law]()|[GP](https://www.thegreenpapers.com/P24/WA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WA-R) - DSP|
-|WV - West Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/WV-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WV-R) - DSP|
-|WI - Wisconsin|[Law]()|[GP](https://www.thegreenpapers.com/P24/WI-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WI-R) - DSP|
-|WY - Wyoming|[Law]()|[GP](https://www.thegreenpapers.com/P24/WY-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WY-R) - DSP|
-|PR - Puerto Rico|[Law]()|[GP](https://www.thegreenpapers.com/P24/PR-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/PR-R) - DSP|
-|GU - Guam|[Law]()|[GP](https://www.thegreenpapers.com/P24/GU-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/GU-R) - DSP|
-|AS - American Samoa|[Law]()|[GP](https://www.thegreenpapers.com/P24/AS-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/AS-R) - DSP|
+|WA - Washington|[Law]()|[GP](https://www.thegreenpapers.com/P24/WA-D) - [DSP](https://www.wa-democrats.org/about/documents)|[GP](https://www.thegreenpapers.com/P24/WA-R) - DSP|
+|WV - West Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/WV-D) - [DSP](https://wvdemocrats.com/2024-wvdp-delegate-selection-plan-30-day-public-comment)|[GP](https://www.thegreenpapers.com/P24/WV-R) - DSP|
+|WI - Wisconsin|[Law]()|[GP](https://www.thegreenpapers.com/P24/WI-D) - [DSP](https://wisdems.org/2024dncdelegates)|[GP](https://www.thegreenpapers.com/P24/WI-R) - DSP|
+|WY - Wyoming|[Law]()|[GP](https://www.thegreenpapers.com/P24/WY-D) - [DSP](https://www.wyodems.org/2024convention)|[GP](https://www.thegreenpapers.com/P24/WY-R) - DSP|
+|PR - Puerto Rico|[Law]()|[GP](https://www.thegreenpapers.com/P24/PR-D) - [DSP](https://prdems.org/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/PR-R) - DSP|
+|GU - Guam|[Law]()|[GP](https://www.thegreenpapers.com/P24/GU-D) - [DSP](https://www.facebook.com/guamdemocrats)|[GP](https://www.thegreenpapers.com/P24/GU-R) - DSP|
+|AS - American Samoa|[Law]()|[GP](https://www.thegreenpapers.com/P24/AS-D) - [DSP](https://asdems.com)|[GP](https://www.thegreenpapers.com/P24/AS-R) - DSP|
 
