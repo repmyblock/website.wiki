@@ -53,13 +53,13 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |OK - Oklahoma|[Law]()|[GP](https://www.thegreenpapers.com/P24/OK-D) - [DSP](https://okdemocrats.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/OK-R) - DSP|
 |OR - Oregon|[Law]()|[GP](https://www.thegreenpapers.com/P24/OR-D) - [DSP](https://dpo.org/2024-democratic-national-convention)|[GP](https://www.thegreenpapers.com/P24/OR-R) - DSP|
 |PA - Pennsylvania|[Law]()|[GP](https://www.thegreenpapers.com/P24/PA-D) - [DSP](https://www.padems.com/2024_Delegate_Selection_Plan)|[GP](https://www.thegreenpapers.com/P24/PA-R) - DSP|
-|RI - Rhode Island|[Law]()|[GP](https://www.thegreenpapers.com/P24/RI-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/RI-R) - DSP|
-|SC - South Carolina|[Law]()|[GP](https://www.thegreenpapers.com/P24/SC-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/SC-R) - DSP|
-|SD - South Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/SD-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/SD-R) - DSP|
-|TN - Tennessee|[Law]()|[GP](https://www.thegreenpapers.com/P24/TN-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/TN-R) - DSP|
-|UT - Utah|[Law]()|[GP](https://www.thegreenpapers.com/P24/UT-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/UT-R) - DSP|
-|VT - Vermont|[Law]()|[GP](https://www.thegreenpapers.com/P24/VT-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/VT-R) - DSP|
-|VA - Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/VA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/VA-R) - DSP|
+|RI - Rhode Island|[Law]()|[GP](https://www.thegreenpapers.com/P24/RI-D) - [DSP](https://www.ridemocrats.org/news)|[GP](https://www.thegreenpapers.com/P24/RI-R) - DSP|
+|SC - South Carolina|[Law]()|[GP](https://www.thegreenpapers.com/P24/SC-D) - [DSP](https://scdp.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/SC-R) - DSP|
+|SD - South Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/SD-D) - [DSP](https://sddp.org/plan)|[GP](https://www.thegreenpapers.com/P24/SD-R) - DSP|
+|TN - Tennessee|[Law]()|[GP](https://www.thegreenpapers.com/P24/TN-D) - [DSP](https://www.tndp.org/our-party)|[GP](https://www.thegreenpapers.com/P24/TN-R) - DSP|
+|UT - Utah|[Law]()|[GP](https://www.thegreenpapers.com/P24/UT-D) - [DSP](https://utahdemocrats.org/24-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/UT-R) - DSP|
+|VT - Vermont|[Law]()|[GP](https://www.thegreenpapers.com/P24/VT-D) - [DSP](https://www.vtdemocrats.org/delegate-plan)|[GP](https://www.thegreenpapers.com/P24/VT-R) - DSP|
+|VA - Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/VA-D) - [DSP](https://vademocrats.org/delegateselection)|[GP](https://www.thegreenpapers.com/P24/VA-R) - DSP|
 |WA - Washington|[Law]()|[GP](https://www.thegreenpapers.com/P24/WA-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WA-R) - DSP|
 |WV - West Virginia|[Law]()|[GP](https://www.thegreenpapers.com/P24/WV-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WV-R) - DSP|
 |WI - Wisconsin|[Law]()|[GP](https://www.thegreenpapers.com/P24/WI-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/WI-R) - DSP|
