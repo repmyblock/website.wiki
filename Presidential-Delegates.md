@@ -13,7 +13,7 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 
 | | | Democrat | Republican | 
 | --- |---  | ---  | ---  |
-|AB - Abroad|[Law]() - BP|GP - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|GP - DSP| 
+|AB - Abroad|Law - BP|GP - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|GP - DSP| 
 |AL - Alabama|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Alabama,_2024)|[GP](https://www.thegreenpapers.com/P24/AL-D) - [DSP](https://aldemocrats.org/2024-alabama-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AL-R) - DSP| 
 |AK - Alaska|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Alaska,_2024)|[GP](https://www.thegreenpapers.com/P24/AK-D) - [DSP](https://alaskademocrats.org/party-documents/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AK-R)- DSP| 
 |AZ - Arizona|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Arizona,_2024)|[GP](https://www.thegreenpapers.com/P24/AZ-D) - [DSP](https://azdem.org/dnc-delegate-selection)|[GP](https://www.thegreenpapers.com/P24/AZ-R) - DSP|
@@ -64,7 +64,7 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |WV - West Virginia|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_West_Virginia,_2024)|[GP](https://www.thegreenpapers.com/P24/WV-D) - [DSP](https://wvdemocrats.com/2024-wvdp-delegate-selection-plan-30-day-public-comment)|[GP](https://www.thegreenpapers.com/P24/WV-R) - DSP|
 |WI - Wisconsin|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Wisconsin,_2024)|[GP](https://www.thegreenpapers.com/P24/WI-D) - [DSP](https://wisdems.org/2024dncdelegates)|[GP](https://www.thegreenpapers.com/P24/WI-R) - DSP|
 |WY - Wyoming|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Wyoming,_2024)|[GP](https://www.thegreenpapers.com/P24/WY-D) - [DSP](https://www.wyodems.org/2024convention)|[GP](https://www.thegreenpapers.com/P24/WY-R) - DSP|
-|PR - Puerto Rico|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Montana,_2024)|[GP](https://www.thegreenpapers.com/P24/PR-D) - [DSP](https://prdems.org/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/PR-R) - DSP|
+|PR - Puerto Rico|[Law]() - BP|[GP](https://www.thegreenpapers.com/P24/PR-D) - [DSP](https://prdems.org/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/PR-R) - DSP|
 |GU - Guam|[Law]() - BP|[GP](https://www.thegreenpapers.com/P24/GU-D) - [DSP](https://www.facebook.com/guamdemocrats)|[GP](https://www.thegreenpapers.com/P24/GU-R) - DSP|
 |AS - American Samoa|[Law]() - BP|[GP](https://www.thegreenpapers.com/P24/AS-D) - [DSP](https://asdems.com)|[GP](https://www.thegreenpapers.com/P24/AS-R) - DSP|
 
