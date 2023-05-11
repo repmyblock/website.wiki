@@ -16,7 +16,7 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 
 | | | Democrat | Republican | 
 | --- |---  | ---  | ---  |
-|AB - Abroad|Law - [BP](https://ballotpedia.org/Democrats_Abroad_presidential_primary,_2024)|GP - [RMB](https://static.repmyblock.org/USPrez/2024/DNC/AB_20230415_DNC_DelegateSelectionPlan.pdf) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|GP - DSP| 
+|AB - Abroad| - [BP](https://ballotpedia.org/Democrats_Abroad_presidential_primary,_2024)|GP - [RMB](https://static.repmyblock.org/USPrez/2024/DNC/AB_20230415_DNC_DelegateSelectionPlan.pdf) - [DSP](https://www.democratsabroad.org/dsp_members_apemea)|| 
 |AL - Alabama|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Alabama,_2024)|[GP](https://www.thegreenpapers.com/P24/AL-D) - [RMB](https://static.repmyblock.org/USPrez/2024/DNC/AB_20230415_DNC_DelegateSelectionPlan.pdf) - [DSP](https://aldemocrats.org/2024-alabama-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AL-R) - RMB - DSP| 
 |AK - Alaska|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Alaska,_2024)|[GP](https://www.thegreenpapers.com/P24/AK-D) - [RMB](https://static.repmyblock.org/USPrez/2024/DNC/AB_20230415_DNC_DelegateSelectionPlan.pdf) - [DSP](https://alaskademocrats.org/party-documents/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/AK-R) - RMB - DSP| 
 |AZ - Arizona|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_Arizona,_2024)|[GP](https://www.thegreenpapers.com/P24/AZ-D) - [RMB](https://static.repmyblock.org/USPrez/2024/DNC/AB_20230415_DNC_DelegateSelectionPlan.pdf) - [DSP](https://azdem.org/dnc-delegate-selection)|[GP](https://www.thegreenpapers.com/P24/AZ-R) - RMB - DSP|
