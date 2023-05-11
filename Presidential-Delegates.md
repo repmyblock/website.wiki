@@ -52,7 +52,7 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |OH - Ohio|[Law]()|[GP](https://www.thegreenpapers.com/P24/OH-D) - [DSP](https://ohiodems.org/2024-delegate-selection-and-affirmative-action-equity-and-inclusion-plan)|[GP](https://www.thegreenpapers.com/P24/OH-R) - DSP|
 |OK - Oklahoma|[Law]()|[GP](https://www.thegreenpapers.com/P24/OK-D) - [DSP](https://okdemocrats.org/2024-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/OK-R) - DSP|
 |OR - Oregon|[Law]()|[GP](https://www.thegreenpapers.com/P24/OR-D) - [DSP](https://dpo.org/2024-democratic-national-convention)|[GP](https://www.thegreenpapers.com/P24/OR-R) - DSP|
-|PA - Pennsylvania|[Law]()|[GP](https://www.thegreenpapers.com/P24/PA-D) - [DSP](https://www.padems.com/pa-dems-unveil-delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/PA-R) - DSP|
+|PA - Pennsylvania|[Law]()|[GP](https://www.thegreenpapers.com/P24/PA-D) - [DSP](https://www.padems.com/2024_Delegate_Selection_Plan)|[GP](https://www.thegreenpapers.com/P24/PA-R) - DSP|
 |RI - Rhode Island|[Law]()|[GP](https://www.thegreenpapers.com/P24/RI-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/RI-R) - DSP|
 |SC - South Carolina|[Law]()|[GP](https://www.thegreenpapers.com/P24/SC-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/SC-R) - DSP|
 |SD - South Dakota|[Law]()|[GP](https://www.thegreenpapers.com/P24/SD-D) - [DSP](XXX)|[GP](https://www.thegreenpapers.com/P24/SD-R) - DSP|
