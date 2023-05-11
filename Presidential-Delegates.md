@@ -67,4 +67,4 @@ Important dates: https://docs.google.com/spreadsheets/d/1jJWnA1PJ2bEAPZo84hg1rDO
 |PR - Puerto Rico|[Law]() - BP|[GP](https://www.thegreenpapers.com/P24/PR-D) - [DSP](https://prdems.org/delegate-selection-plan)|[GP](https://www.thegreenpapers.com/P24/PR-R) - DSP|
 |GU - Guam|[Law]() - BP|[GP](https://www.thegreenpapers.com/P24/GU-D) - [DSP](https://www.facebook.com/guamdemocrats)|[GP](https://www.thegreenpapers.com/P24/GU-R) - DSP|
 |AS - American Samoa|[Law]() - BP|[GP](https://www.thegreenpapers.com/P24/AS-D) - [DSP](https://asdems.com)|[GP](https://www.thegreenpapers.com/P24/AS-R) - DSP|
-|AV - American Virgin Islands|[Law]() - (BP](https://ballotpedia.org/Presidential_election_in_the_U.S._Virgin_Islands,_2024)|[GP](https://www.thegreenpapers.com/P24/AV-D) - [DSP](https://avdems.com)|[GP](https://www.thegreenpapers.com/P24/AV-R) - DSP|
+|AV - American Virgin Islands|[Law]() - [BP](https://ballotpedia.org/Presidential_election_in_the_U.S._Virgin_Islands,_2024)|[GP](https://www.thegreenpapers.com/P24/AV-D) - [DSP](https://avdems.com)|[GP](https://www.thegreenpapers.com/P24/AV-R) - DSP|
