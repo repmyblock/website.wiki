@@ -34,5 +34,8 @@ https://www.wa-democrats.org/about/documents<BR>
 https://FileForPCO.com (Private group.)<BR>
 https://www.sos.wa.gov/elections/vrdb/extract-requests.aspx
 
+### Tennessee _(last check 05/27/2023)_
+Shelby County: https://www.electionsshelbytn.gov/sites/default/files/documents/scec/Voter%20List%20and%20Map%20Request%20Form%20Aug%202021.pdf?fbclid=IwAR1glOuKNqzZ3fV5ZTtFAL37w-nHzOBHQ_CijcV54jEMm58ZfznZRhvS4qs
+
 ### [U.S. DEPARTMENT OF AGRICULTURE](http://www.usda.gov/)
 https://www.fsa.usda.gov/news-room/county-committee-elections/index<BR>
