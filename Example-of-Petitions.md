@@ -25,6 +25,9 @@ Broward County: https://www.browardvotes.gov
 ### Illinois _(last check 12/10/2021)_
 https://www.elections.il.gov/agencyforms/3%20Petition%20Forms/<BR>
 
+### Massachusetts _(last check 3/21/2024)_
+https://massdems.org/your-party/town-and-ward-committees/<BR>
+
 ### Minnesota _(last check 4/20/2023)_
 https://www.sos.state.mn.us/election-administration-campaigns/data-maps/registered-voter-list-requests/<BR>
 https://www.sos.state.mn.us/media/2641/registered-voter-list-request-form.pdf<BR>
