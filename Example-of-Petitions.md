@@ -4,6 +4,12 @@ https://www.ohiosos.gov/elections/elections-officials/forms-petitions<BR>
 ### New York _(last check 12/10/2021)_
 https://www.elections.ny.gov/RunningOffice.html<BR>
 
+<UL>
+Filling rules:
+<LI>NYC:</lI>
+<LI>Albany:</LI>
+</UL>
+
 ### New Jersey _(last check 04/12/2023)_
 https://www.co.somerset.nj.us/government/elected-officials/county-clerk/election-division/county-committee<BR>
 https://www.co.somerset.nj.us/home/showpublisheddocument/42293/637613409610570000<BR>
